@@ -3,6 +3,9 @@
 In the spirit of transparency, I'm sharing the student feedback I've received on courses I've taught in the past. Hope this helps some students get a better idea of what to expect in my courses.
 
 - 2026
+  - Autumn (UWB)
+    - [CSS 132: Programming For Engineers I](./Khemani-AU26-CSS132A.pdf)
+    - [CSS 142: Programming I](./Khemani-AU26-CSS142B.pdf)    
   - Spring (LWTech)
     - [CS433: Programming Languages](./CS43328392CS43328392-S26-ProgrammingLanguages-Section28392_VisheshKhemani.pdf) 
   - Winter (LWTech)
